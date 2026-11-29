@@ -173,7 +173,7 @@ Scrape the deglazed bits and any browned bits from the sheet pan into the stock 
 
 Reduce heat and simmer gently, skimming fat from surface occasionally and turning wings so both sides get a chance to be submerged, until liquid is flavorful, mahogany in color, and reduced by about one-third (about 45–60 minutes).
 
-Strain through a fine-mesh strainer into a 7-quart pot, discarding solids, and bring to a simmer. Leave the fat in for now; it comes off more cleanly once the gravy is cold. Wash the 12-quart pot for the potatoes.
+Strain through a fine-mesh strainer into a 7-quart pot, discarding solids, and bring to a simmer. Wash the 12-quart pot for the potatoes.
 
 Add and whisk constantly until completely incorporated:
 
