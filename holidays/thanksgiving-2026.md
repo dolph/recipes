@@ -205,7 +205,7 @@ Bring mixture to a simmer over medium-high heat, stirring occasionally. Immediat
 
 ### Mashed potatoes
 
-When potatoes are done, lower oven to 350 F for the topping. While potatoes are still very hot (hold with a kitchen towel), halve them and press them through a potato ricer (or a food mill fitted with its fine disk) into the 12-quart pot. There is no need to peel them first: the skins stay behind in the hopper, so clear them out between batches. Do not use a masher or mixer, which leave lumps or turn the potatoes gluey.
+When potatoes are done, lower oven to 350 F for the topping. While potatoes are still very hot (hold with a kitchen towel), peel them quickly without fussing over every scrap of skin, then press them through a potato ricer (or a food mill fitted with its fine disk) into the 12-quart pot. The ricer or food mill catches any remaining skin, so clear it out between batches. Do not use a masher or mixer, which leave lumps or turn the potatoes gluey.
 
 Return garlic mixture to a simmer, then strain into pot with potatoes, discarding solids.
 
