@@ -205,11 +205,11 @@ Bring mixture to a simmer over medium-high heat, stirring occasionally. Immediat
 
 ### Mashed potatoes
 
-When potatoes are done, lower oven to 350 F for the topping. Remove skins while potatoes are very hot (hold with a kitchen towel), add to a 12-quart pot, and mash immediately.
+When potatoes are done, lower oven to 350 F for the topping. While potatoes are still very hot (hold with a kitchen towel), peel them quickly without fussing over every scrap of skin, then press them through a potato ricer (or a food mill fitted with its fine disk) into the 12-quart pot. The ricer or food mill catches any remaining skin, so clear it out between batches. Do not use a masher or mixer, which leave lumps or turn the potatoes gluey.
 
 Return garlic mixture to a simmer, then strain into pot with potatoes, discarding solids.
 
-Set potato mixture over medium heat and whisk until liquid is incorporated and potatoes are very smooth and bubbling. Taste and season with more salt if needed.
+Set potato mixture over medium heat and stir with a flat whisk until liquid is incorporated and potatoes are smooth and bubbling. Taste and season with more salt if needed.
 
 Transfer to a 13x9" baking dish, cover, and refrigerate.
 
@@ -346,7 +346,7 @@ Pour into each baking sheet:
 
 - 240 grams (1 cup) **water**
 
-Roast until skin is mostly golden brown (about 20-25 minutes).
+Roast until skin is mostly golden brown (about 20-25 minutes). Check at 15 minutes; the skin can burn quickly after that.
 
 **2:30 PM**: Reduce oven temperature to 300 F and continue to roast, swapping racks and rotating baking sheets halfway through, brushing with glaze every 20 minutes, and adding more water as needed to maintain liquid in baking sheets, until the breasts register 150 F and the thighs register 170 F (50-80 minutes longer; two loaded sheets in one oven tend toward the long end). Remove each piece as it reaches temperature.
 
