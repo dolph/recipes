@@ -346,7 +346,7 @@ Pour into each baking sheet:
 
 - 240 grams (1 cup) **water**
 
-Roast until skin is mostly golden brown (about 20-25 minutes).
+Roast until skin is mostly golden brown (about 20-25 minutes). Check at 15 minutes; the skin can burn quickly after that.
 
 **2:30 PM**: Reduce oven temperature to 300 F and continue to roast, swapping racks and rotating baking sheets halfway through, brushing with glaze every 20 minutes, and adding more water as needed to maintain liquid in baking sheets, until the breasts register 150 F and the thighs register 170 F (50-80 minutes longer; two loaded sheets in one oven tend toward the long end). Remove each piece as it reaches temperature.
 
