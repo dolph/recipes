@@ -209,7 +209,7 @@ When potatoes are done, lower oven to 350 F for the topping. While potatoes are 
 
 Return garlic mixture to a simmer, then strain into pot with potatoes, discarding solids.
 
-Set potato mixture over medium heat and fold with a stiff silicone spatula until liquid is incorporated and potatoes are smooth and bubbling. Stir no more than needed, because overworking riced potatoes makes them gluey. Taste and season with more salt if needed.
+Set potato mixture over medium heat and stir with a flat whisk until liquid is incorporated and potatoes are smooth and bubbling. Taste and season with more salt if needed.
 
 Transfer to a 13x9" baking dish, cover, and refrigerate.
 
