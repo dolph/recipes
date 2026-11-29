@@ -181,7 +181,7 @@ Add and whisk constantly until completely incorporated:
 
 Simmer, whisking often and skimming any foam from surface, until gravy is thick enough to coat a spoon (about 8–10 minutes). This makes about 3.5 quarts.
 
-Cool, cover, and refrigerate overnight. The fat will rise and harden into a layer on top.
+Cool, cover, and refrigerate.
 
 ### Roast potatoes
 
