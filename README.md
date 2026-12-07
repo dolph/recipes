@@ -131,6 +131,7 @@
 - [Coleslaw](sides/coleslaw.md)
 - [Crab mac](sides/crab-mac.md)
 - [Creamed corn](sides/creamed-corn.md)
+- [Crispy gnocchi with brown butter and sage](sides/crispy-gnocchi.md)
 - [Feta smashed potatoes](sides/feta-smashed-potatoes.md) ★
 - [Greek salad](sides/greek-salad.md) ★
 - [Green bean casserole](sides/green-bean-casserole.md)
