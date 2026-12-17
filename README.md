@@ -179,6 +179,7 @@
 - [Rémoulade](condiments/remoulade.md)
 - [Ranch dressing](condiments/ranch-dressing.md)
 - [Salsa](condiments/salsa.md)
+- [Salsa verde de chile de árbol](condiments/salsa-verde-de-chile-de-arbol.md)
 - [Tzatziki](condiments/tzatziki.md)
 
 ## Stocks

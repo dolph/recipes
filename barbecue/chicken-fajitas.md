@@ -31,4 +31,4 @@ Serve with:
 - **Sharp cheddar**, shredded
 - **Sour cream**
 - **Guacamole**
-- **Salsa verde**
+- [Salsa verde de chile de árbol](../condiments/salsa-verde-de-chile-de-arbol.md)
