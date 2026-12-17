@@ -1,4 +1,4 @@
-# Green de árbol sauce
+# Salsa verde de chile de árbol
 
 > Makes about 2 cups. For [chicken fajitas](../barbecue/chicken-fajitas.md).
 
