@@ -1,6 +1,6 @@
 # Salsa verde de chile de árbol
 
-> Makes about 2 cups. For [chicken fajitas](../barbecue/chicken-fajitas.md).
+> Makes about 2 cups.
 
 Simmer in a medium saucepan of water for 5 minutes, until softened and just turning olive green, then drain, saving 120 milliliters of the cooking water, and cool for 15 minutes:
 
