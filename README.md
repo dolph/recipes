@@ -58,6 +58,7 @@
 - [Cioppino](seafood/cioppino.md)
 - [Clam & scallop stew](seafood/mussel-and-scallop-stew.md) (mussels?)
 - [Coconut chicken & rice](one-pot/coconut-chicken-and-rice.md)
+- [Coconut red curry with shrimp](seafood/coconut-red-curry-with-shrimp.md)
 - [Croatian mussels](seafood/croatian-mussels.md)
 - [Fish stew](seafood/fish-stew.md)
 - [Fish tacos](seafood/fish-tacos.md)
