@@ -25,7 +25,7 @@ Whisk in:
 - 720 grams **whole milk**
 - 20 milliliters **vanilla extract**
 
-Fold into the custard until evenly coated, and then rest for 30 minutes at room temperature, folding twice more:
+Toss in the custard until evenly coated, and then rest for 30 minutes at room temperature, tossing to coat evenly twice more:
 
 - Dried brioche
 
