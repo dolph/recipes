@@ -4,15 +4,15 @@
 
 ## Two days ahead: bake and press
 
-Preheat the oven to 300 F. Dry on wire racks set over rimmed baking sheets, flipping halfway, until the surface is dry but not browned, about 20 minutes:
+Preheat the oven to 300 F. Dry on two rimmed baking sheets, stirring halfway, until the surface is dry but not browned, about 20 minutes:
 
-- 680 grams **brioche**, sliced 3/4 inch thick
+- 680 grams **brioche**, torn into even 1-inch chunks
 
 Increase the oven to 325 F. Grease a 13x9-inch metal baking pan, line it with a parchment sling, and then grease the parchment:
 
 - 15 grams **unsalted butter**, softened
 
-Whisk together in a large bowl until no streaks of egg remain:
+Whisk together in a very large bowl until no streaks of egg remain:
 
 - 75 grams **light brown sugar**
 - 4 grams **ground cinnamon**
@@ -25,12 +25,11 @@ Whisk in:
 - 720 grams **whole milk**
 - 20 milliliters **vanilla extract**
 
-Build two flat, tightly fitted layers in the pan, trimming bread to fill any gaps. Pour half of the custard over each layer, and press down with a spatula:
+Fold into the custard until evenly coated, and then rest for 30 minutes at room temperature, folding twice more:
 
 - Dried brioche
-- Custard
 
-Rest for 30 minutes at room temperature, pressing the bread down twice more.
+Transfer to the pan with any remaining custard, and press into an even, compact slab with a spatula.
 
 Cover tightly with foil and bake until the center reaches 175 F, about 50 to 60 minutes.
 
