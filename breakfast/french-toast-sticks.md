@@ -23,7 +23,7 @@ Whisk together in a large bowl until no streaks of egg remain:
 Whisk in:
 
 - 720 grams **whole milk**
-- 15 milliliters **vanilla extract**
+- 20 milliliters **vanilla extract**
 
 Build two flat, tightly fitted layers in the pan, trimming bread to fill any gaps. Pour half of the custard over each layer, and press down with a spatula:
 
