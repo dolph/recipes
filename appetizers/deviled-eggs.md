@@ -29,7 +29,7 @@ Peel the eggs under cool running water, pat dry, and halve lengthwise. Move all 
 
 Process in a food processor until completely smooth, scraping down the sides as needed:
 
-- 45 g **Jimmy John's cherry peppers**, drained and seeded
+- 45 g **Jimmy John's cherry peppers**, drained
 - 15 mL brine from the cherry pepper jar
 - 45 g **mayonnaise**
 - 23 g **Dijon mustard**
