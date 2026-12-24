@@ -6,6 +6,7 @@
 - [Carne guisada](one-pot/carne-guisada.md) ★
 - [Chilaquiles](breakfast/chilaquiles.md)
 - [French toast](breakfast/french-toast.md)
+- [French toast sticks](breakfast/french-toast-sticks.md)
 - [Pancakes](breakfast/pancakes.md)
 
 ### Baked
@@ -193,3 +194,4 @@
 - [Easter](holidays/easter.md)
 - [Thanksgiving](holidays/thanksgiving.md)
 - [Christmas Eve](holidays/christmas-eve.md)
+- [Christmas](holidays/christmas.md)
