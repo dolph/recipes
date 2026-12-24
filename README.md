@@ -94,6 +94,7 @@
 - [Spaghetti with fried eggs](pasta/spaghetti-with-fried-eggs.md)
 - [Sushi rice](seafood/sushi.md)
 - [Tortilla soup](one-pot/tortilla-soup.md)
+- [White chicken chili](one-pot/white-chicken-chili.md)
 
 ## Smoked
 
