@@ -31,6 +31,7 @@
 - [Caesar salad](appetizers/ceasar-salad.md)
 - [Chicken wings](appetizers/chicken-wings.md) (and buffalo sauce and lemon pepper sauce)
 - [Crab salad](seafood/crab-salad.md)
+- [Deviled eggs](appetizers/deviled-eggs.md)
 - [Guacamole](appetizers/guacamole.md)
 - [Herb coeur à la crème](appetizers/herb-coeur-a-la-creme.md)
 - [Popcorn](popcorn.md)
